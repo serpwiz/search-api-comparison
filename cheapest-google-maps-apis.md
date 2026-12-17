@@ -1,4 +1,4 @@
-# The best Google Maps APIs in 2026, by cost per place
+# Best Google Maps APIs in 2026, by cost per place
 
 Full write-up with per-provider notes: https://serpwiz.com/vs/best-google-maps-apis
 
@@ -22,6 +22,10 @@ Cost of 100,000 Google Maps places at each API's entry rate, from public pricing
 | 14 | [Apify](https://apify.com/compass/crawler-google-places) | No-code scheduling and exports | $400.00 | 1 result = 1 place | per place returned | Extra details +$1.05–2/1K places, reviews +$0.26–0.50/1K, images +$0.26–0.50/1K |
 
 ## FAQ
+
+### What is the best Google Maps API?
+
+For the most places per dollar, SerpWiz. For point-and-click exports to spreadsheets, Outscraper or Apify. For official Google data under Google's terms, the Google Places API, at a much higher price per place.
 
 ### What is the cheapest Google Maps API?
 

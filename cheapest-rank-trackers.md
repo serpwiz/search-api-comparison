@@ -1,4 +1,4 @@
-# The best rank trackers in 2026, by cost per check
+# Best rank trackers in 2026, by cost per check
 
 Full write-up with per-provider notes: https://serpwiz.com/vs/best-rank-trackers
 
@@ -26,13 +26,13 @@ A check is one keyword looked up once (daily tracking is about 30 checks a keywo
 
 ## FAQ
 
-### What is the cheapest rank tracker?
-
-SerpWiz, at $0.15 per 1,000 keyword checks with no tracker fee. The next cheapest entry plan we found is SE Ranking at $2.15 per 1,000 checks.
-
 ### What is the best rank tracker?
 
 For rankings alone at the lowest cost, SerpWiz. For an all-in-one SEO suite, Semrush or SE Ranking. For backlink research alongside rankings, Ahrefs. For local grid heatmaps, Local Falcon or the SerpWiz Maps grid scan.
+
+### What is the cheapest rank tracker?
+
+SerpWiz, at $0.15 per 1,000 keyword checks with no tracker fee. The next cheapest entry plan we found is SE Ranking at $2.15 per 1,000 checks.
 
 ### How were the rank trackers compared?
 

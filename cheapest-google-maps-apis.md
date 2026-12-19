@@ -25,7 +25,7 @@ Cost of 100,000 Google Maps places at each API's entry rate, from public pricing
 
 ### What is the best Google Maps API?
 
-For the most places per dollar, SerpWiz. For point-and-click exports to spreadsheets, Outscraper or Apify. For official Google data under Google's terms, the Google Places API, at a much higher price per place.
+For the most places per dollar, SerpWiz. For official Google data under Google's terms, the Google Places API, at a much higher price per place.
 
 ### What is the cheapest Google Maps API?
 

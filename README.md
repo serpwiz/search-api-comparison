@@ -40,18 +40,18 @@ Prices last checked: **7 Dec 2026**.
 
 ## [Cheapest rank trackers](cheapest-rank-trackers.md)
 
-| # | Name | Best for | $ / 1K checks (entry plan) | Entry plan | Updates | Google Maps |
-|---|---|---|---|---|---|---|
-| 1 | [SerpWiz](https://serpwiz.com/rank-tracker) | Cheapest, pay per check | $0.150 | $10/mo · 66,667 checks | daily, weekly or on demand | included |
-| 2 | [SE Ranking](https://seranking.com/subscription.html) | Value SEO suite | $2.15 | Core · $129/mo · 2,000 keywords | daily | included |
-| 3 | [SERPRobot](https://www.serprobot.com/pricing) | Very small keyword lists | $2.22 | 1 SERP Bot · $4.99/mo · 75 keywords | daily | — |
-| 4 | [Ranktracker.com](https://www.ranktracker.com/pricing/) | Budget SEO suite with tracking | $2.60 | Launch · $39/mo · 500 keywords | daily | — |
-| 5 | [Wincher](https://www.wincher.com/pricing) | Affordable daily tracking | $3.27 | Basic 500 · $49/mo · 500 keywords | daily | included |
-| 6 | [ProRankTracker](https://proranktracker.com/plans_and_pricing) | Rank tracking plus AI prompts | $3.30 | Starter · $99/mo · 1,000 keywords | daily | — |
-| 7 | [Local Falcon](https://www.localfalcon.com/pricing) | Local grid heatmaps | $3.33 | Starter · $24.99/mo · 7,500 credits | per grid point | included |
-| 8 | [Advanced Web Ranking](https://www.advancedwebranking.com/pricing) | Enterprise reporting | $4.58 | Pro · $139/mo · 7,000 keywords | weekly | — |
-| 9 | [Serpstat](https://serpstat.com/page/pricing-plans/) | Budget SEO suite | $5.01 | Individual · $50/mo · 333 keywords | daily | — |
-| 10 | [AccuRanker](https://www.accuranker.com/pricing/) | Large keyword sets | $5.15 | Professional 2,000 · $309/mo · 2,000 keywords | daily | — |
+| # | Name | Best for | $ / 1K checks (entry plan) | Entry plan | Updates | Positions 31–100 | Google Maps |
+|---|---|---|---|---|---|---|---|
+| 1 | [SerpWiz](https://serpwiz.com/rank-tracker) | Cheapest, pay per check | $0.150 | $10/mo · 66,667 checks | daily, weekly or on demand | Yes, throughout | included |
+| 2 | [SE Ranking](https://seranking.com/subscription.html) | Value SEO suite | $2.15 | Core · $129/mo · 2,000 keywords | daily | Not stated | included |
+| 3 | [SERPRobot](https://www.serprobot.com/pricing) | Very small keyword lists | $2.22 | 1 SERP Bot · $4.99/mo · 75 keywords | daily | Not stated | — |
+| 4 | [Ranktracker.com](https://www.ranktracker.com/pricing/) | Budget SEO suite with tracking | $2.60 | Launch · $39/mo · 500 keywords | daily | Yes | — |
+| 5 | [Wincher](https://www.wincher.com/pricing) | Affordable daily tracking | $3.27 | Basic 500 · $49/mo · 500 keywords | daily | No, top 30 only | included |
+| 6 | [ProRankTracker](https://proranktracker.com/plans_and_pricing) | Rank tracking plus AI prompts | $3.30 | Starter · $99/mo · 1,000 keywords | daily | Not stated | — |
+| 7 | [Local Falcon](https://www.localfalcon.com/pricing) | Local grid heatmaps | $3.33 | Starter · $24.99/mo · 7,500 credits | per grid point | n/a (Maps only) | included |
+| 8 | [Advanced Web Ranking](https://www.advancedwebranking.com/pricing) | Enterprise reporting | $4.58 | Pro · $139/mo · 7,000 keywords | weekly | Not stated | — |
+| 9 | [Serpstat](https://serpstat.com/page/pricing-plans/) | Budget SEO suite | $5.01 | Individual · $50/mo · 333 keywords | daily | Not stated | — |
+| 10 | [AccuRanker](https://www.accuranker.com/pricing/) | Large keyword sets | $5.15 | Professional 2,000 · $309/mo · 2,000 keywords | daily | Yes, restored Dec 17 | — |
 
 [Full table →](cheapest-rank-trackers.md)
 

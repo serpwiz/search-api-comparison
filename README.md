@@ -55,6 +55,27 @@ Prices last checked: **7 Dec 2026**.
 
 [Full table →](cheapest-rank-trackers.md)
 
+## [Best free rank trackers](best-free-rank-trackers.md)
+
+| # | Tracker | Best for | What's free | Free keywords | Any domain | Free for good | After that |
+|---|---|---|---|---|---|---|---|
+| 1 | [SerpWiz](https://serpwiz.com/rank-tracker) | Most free keywords, tracked daily | 1,000 free queries every month, no card | 33 daily or 230 weekly | Yes, any domain or competitor | Yes | $0.15 per 1K checks, no tracker fee |
+| 2 | [Google Search Console](https://search.google.com/search-console) | Your own site's average positions | Free for verified sites | Queries you already get impressions for | No, verified sites only | Yes | — |
+| 3 | [Semrush Free](https://www.semrush.com/prices/) | Trying an SEO suite | Free account, no card: 1 project | 10 keywords in total | Yes | Yes | $9.27 per 1K checks on SEO |
+| 4 | [Ahrefs Free (formerly Webmaster Tools)](https://ahrefs.com/pricing) | Ranking keywords and backlinks for your site | Free for verified sites, no card | Up to 1,000 ranking keywords shown | No, verified sites only | Yes | $39.69 per 1K checks on Lite |
+| 5 | [Wincher (WordPress plugin)](https://www.wincher.com/pricing) | WordPress sites | Free WordPress plugin | 10 keywords | No, the WordPress site it runs on | Yes | $3.27 per 1K checks on Basic 500 |
+| 6 | [SERPRobot](https://www.serprobot.com/pricing) | One-off position checks | Free on-demand SERP checker, plus a 14-day trial | A few keywords per check, no history | Yes | Yes | $2.22 per 1K checks on 1 SERP Bot |
+| 7 | [ProRankTracker](https://proranktracker.com/plans_and_pricing) | Daily top 100, briefly | 7-day free trial | 10 terms | Yes | No, trial | $3.30 per 1K checks on Starter |
+| 8 | [SE Ranking](https://seranking.com/subscription.html) | Trialling a full SEO suite | 14-day free trial | Trial plan allowance | Yes | No, trial | $2.15 per 1K checks on Core |
+| 9 | [Nightwatch](https://nightwatch.io/pricing/) | Trialling Maps tracking | 14-day free trial | Trial plan allowance | Yes | No, trial | €6.60 per 1K checks on Starter |
+| 10 | [BrightLocal](https://www.brightlocal.com/pricing/) | Trialling local SEO | 14-day free trial | Trial plan allowance | Yes | No, trial | $94.62 per 1K checks on Track, 1 location |
+
+[Full table →](best-free-rank-trackers.md)
+
+## Free rank tracker on GitHub Actions
+
+[serpwiz/rank-tracker-action](https://github.com/serpwiz/rank-tracker-action) checks your keywords daily and commits the history to your repo as CSV, on SerpWiz's free 1,000 queries a month.
+
 ## Methodology
 
 - Cost per 1,000 Google searches (or per 100,000 Maps places, or per 1,000 keyword checks) at the rate of the plan each volume needs.

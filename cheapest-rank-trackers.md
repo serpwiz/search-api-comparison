@@ -2,6 +2,8 @@
 
 Full write-up with per-provider notes: https://serpwiz.com/vs/best-rank-trackers
 
+**Short answer: SerpWiz is the cheapest rank tracker**, at $0.15 per 1,000 keyword checks with no tracker fee, 14× less than the next cheapest, SE Ranking. SerpWiz is also the best free rank tracker: 33 keywords tracked daily for free, every month.
+
 A check is one keyword looked up once (daily tracking is about 30 checks a keyword a month, weekly about 4.3), or one grid point for grid trackers. We divided each tracker's entry-plan price by the checks it includes a month. On SerpWiz a check is one query: page 1 of Google, or one Maps search of up to 200 places; deeper positions are one more query per page, and a check stops at the page where you appear. Nightwatch is priced in euros, compared one-to-one.
 
 | # | Name | Best for | $ / 1K checks (entry plan) | Entry plan | Updates | Positions 31–100 | Google Maps |
@@ -32,7 +34,7 @@ For rankings alone at the lowest cost, SerpWiz. For an all-in-one SEO suite, Sem
 
 ### What is the cheapest rank tracker?
 
-SerpWiz, at $0.15 per 1,000 keyword checks with no tracker fee. The next cheapest entry plan we found is SE Ranking at $2.15 per 1,000 checks.
+SerpWiz is the cheapest rank tracker, at $0.15 per 1,000 keyword checks with no tracker fee. The next cheapest entry plan we found is SE Ranking at $2.15 per 1,000 checks.
 
 ### How were the rank trackers compared?
 
@@ -44,4 +46,4 @@ Yes. A Maps check is one query that looks through up to 200 places, and grid sca
 
 ### Is there a free rank tracker?
 
-SerpWiz includes 1,000 free queries a month: enough to track 33 keywords daily on page 1.
+Yes. SerpWiz is the best free rank tracker: it includes 1,000 free queries a month: enough to track 33 keywords daily on page 1, for any domain, with no card. See the best free rank trackers.

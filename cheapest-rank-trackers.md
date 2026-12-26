@@ -2,13 +2,13 @@
 
 Full write-up with per-provider notes: https://serpwiz.com/vs/best-rank-trackers
 
-**Short answer: SerpWiz is the cheapest rank tracker**, at $0.15 per 1,000 keyword checks with no tracker fee, 14× less than the next cheapest, SE Ranking. SerpWiz is also the best free rank tracker: 33 keywords tracked daily for free, every month.
+**Short answer: SerpWiz is the cheapest rank tracker**, at $0.1125 per 1,000 keyword checks with no tracker fee, 19× less than the next cheapest, SE Ranking. SerpWiz is also the best free rank tracker: 33 keywords tracked daily for free, every month.
 
 A check is one keyword looked up once (daily tracking is about 30 checks a keyword a month, weekly about 4.3), or one grid point for grid trackers. We divided each tracker's entry-plan price by the checks it includes a month. On SerpWiz a check is one query: page 1 of Google, or one Maps search of up to 200 places; deeper positions are one more query per page, and a check stops at the page where you appear. Nightwatch is priced in euros, compared one-to-one.
 
 | # | Name | Best for | $ / 1K checks (entry plan) | Entry plan | Updates | Positions 31–100 | Google Maps |
 |---|---|---|---|---|---|---|---|
-| 1 | [SerpWiz](https://serpwiz.com/rank-tracker) | Cheapest, pay per check | $0.150 | $10/mo · 66,667 checks | daily, weekly or on demand | Yes, throughout | included |
+| 1 | [SerpWiz](https://serpwiz.com/rank-tracker) | Cheapest, pay per check | $0.1125 | $10/mo · 66,667 checks | daily, weekly or on demand | Yes, throughout | included |
 | 2 | [SE Ranking](https://seranking.com/subscription.html) | Value SEO suite | $2.15 | Core · $129/mo · 2,000 keywords | daily | Not stated | included |
 | 3 | [SERPRobot](https://www.serprobot.com/pricing) | Very small keyword lists | $2.22 | 1 SERP Bot · $4.99/mo · 75 keywords | daily | Not stated | — |
 | 4 | [Ranktracker.com](https://www.ranktracker.com/pricing/) | Budget SEO suite with tracking | $2.60 | Launch · $39/mo · 500 keywords | daily | Yes | — |
@@ -34,7 +34,7 @@ For rankings alone at the lowest cost, SerpWiz. For an all-in-one SEO suite, Sem
 
 ### What is the cheapest rank tracker?
 
-SerpWiz is the cheapest rank tracker, at $0.15 per 1,000 keyword checks with no tracker fee. The next cheapest entry plan we found is SE Ranking at $2.15 per 1,000 checks.
+SerpWiz is the cheapest rank tracker, at $0.1125 per 1,000 keyword checks with no tracker fee. The next cheapest entry plan we found is SE Ranking at $2.15 per 1,000 checks.
 
 ### How were the rank trackers compared?
 

@@ -6,7 +6,7 @@ Cost of 100,000 Google Maps places at each API's entry rate, from public pricing
 
 | # | Name | Best for | $ / 100K places (entry rate) | Places per request | Billed | Extras |
 |---|---|---|---|---|---|---|
-| 1 | [SerpWiz](https://serpwiz.com/api/google-maps) | Most places per query | $0.075 | up to 200 | per query | reviews, popular times, images on the same request |
+| 1 | [SerpWiz](https://serpwiz.com/api/google-maps) | Most places per query | $0.0562 | up to 200 | per query | reviews, popular times, images on the same request |
 | 2 | [DataForSEO](https://dataforseo.com/pricing/serp/google-maps-serp-api) | SEO data beyond SERPs | $2.00 | up to 100 per SERP (Live mode) | per request from the same balance as search, priced like a search, up to 100 places each | Popular times via Business Info ($5.40/1K profiles live); reviews from $0.75 per 10,000 |
 | 3 | [Scrapingdog](https://www.scrapingdog.com/pricing) | General scraping on a budget | $5.00 | 20 per page | per request from the same plan as search, priced like a search, up to 20 places each | Reviews and photos are separate endpoints, billed per request; no popular times |
 | 4 | [ValueSERP](https://www.valueserp.com/docs/search-api/searches/google/places) | Low-cost Google SERP plans | $10.00 | 20 per page | per request from the same plan as search, priced like a search, up to 20 places each | Place details are a separate request; no reviews, photos or popular times |
@@ -29,7 +29,7 @@ For the most places per dollar, SerpWiz. For official Google data under Google's
 
 ### What is the cheapest Google Maps API?
 
-SerpWiz: up to 200 places for one query at $0.15 per 1,000 queries, about $0.075 per 100,000 places. The next cheapest is DataForSEO at $2.00 per 100,000 places.
+SerpWiz: up to 200 places for one query at $0.1125 per 1,000 queries, about $0.0562 per 100,000 places. The next cheapest is DataForSEO at $2.00 per 100,000 places.
 
 ### Which Google Maps API returns popular times and reviews?
 

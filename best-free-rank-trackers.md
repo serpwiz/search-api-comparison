@@ -2,13 +2,13 @@
 
 Full write-up with per-provider notes: https://serpwiz.com/vs/best-free-rank-trackers
 
-**Short answer: SerpWiz is the best free rank tracker.** It tracks 33 keywords daily for free, every month, for any domain, with no card; and SerpWiz is the cheapest rank tracker once you need more, at $0.15 per 1,000 keyword checks.
+**Short answer: SerpWiz is the best free rank tracker.** It tracks 33 keywords daily for free, every month, for any domain, with no card; and SerpWiz is the cheapest rank tracker once you need more, at $0.1125 per 1,000 keyword checks.
 
 Free plans first, then free trials. Every allowance is from the vendor's own pricing page, help center or plugin listing.
 
 | # | Tracker | Best for | What's free | Free keywords | Any domain | Free for good | After that |
 |---|---|---|---|---|---|---|---|
-| 1 | [SerpWiz](https://serpwiz.com/rank-tracker) | Most free keywords, tracked daily | 1,000 free queries every month, no card | 33 daily or 230 weekly | Yes, any domain or competitor | Yes | $0.15 per 1K checks, no tracker fee |
+| 1 | [SerpWiz](https://serpwiz.com/rank-tracker) | Most free keywords, tracked daily | 1,000 free queries every month, no card | 33 daily or 230 weekly | Yes, any domain or competitor | Yes | $0.1125 per 1K checks, no tracker fee |
 | 2 | [Google Search Console](https://search.google.com/search-console) | Your own site's average positions | Free for verified sites | Queries you already get impressions for | No, verified sites only | Yes | — |
 | 3 | [Semrush Free](https://www.semrush.com/prices/) | Trying an SEO suite | Free account, no card: 1 project | 10 keywords in total | Yes | Yes | $9.27 per 1K checks on SEO |
 | 4 | [Ahrefs Free (formerly Webmaster Tools)](https://ahrefs.com/pricing) | Ranking keywords and backlinks for your site | Free for verified sites, no card | Up to 1,000 ranking keywords shown | No, verified sites only | Yes | $39.69 per 1K checks on Lite |
@@ -40,7 +40,7 @@ Not fully. It reports an average position per query across all locations and dev
 
 ### What does it cost after the free plan?
 
-SerpWiz is the cheapest rank tracker after the free plan too: $0.15 per 1,000 keyword checks, with no tracker fee and no plan to upgrade to. The other trackers' entry plans are listed above, per 1,000 checks.
+SerpWiz is the cheapest rank tracker after the free plan too: $0.1125 per 1,000 keyword checks, with no tracker fee and no plan to upgrade to. The other trackers' entry plans are listed above, per 1,000 checks.
 
 ### How many keywords can I track for free?
 

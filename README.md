@@ -8,16 +8,16 @@ Prices last checked: **7 Dec 2026**.
 
 | # | API | Best for | $/1K at 10K/mo | at 100K/mo | at 1M/mo | vs SerpWiz (100K) | Google Maps |
 |---|---|---|---|---|---|---|---|
-| 1 | [SerpWiz](https://serpwiz.com/) | Best overall and cheapest | $0.15 | $0.15 | $0.15 | — | yes, up to 200 places per query |
-| 2 | [Scrapingdog](https://www.scrapingdog.com/pricing) | General scraping on a budget | $1.00 | $0.45 | $0.29 | 3.0× | yes, 20 per page |
-| 3 | [Decodo](https://decodo.com/scraping/serp/pricing) | Proxies plus a search API | $0.75 | $0.60 | $0.45 | 4.0× | no |
-| 4 | [SerpHouse](https://www.serphouse.com/pricing) | Many engines on a small plan | $0.75 | $0.62 | $0.62 | 4.2× | no |
-| 5 | [Serper](https://serper.dev/) | Simple prepaid credits | $1.00 | $0.75 | $0.50 | 5.0× | yes, 20 per page |
-| 6 | [Zyte](https://www.zyte.com/pricing/) | Scrapy and custom crawling | $0.85 | $0.85 | $0.40 | 5.7× | no |
-| 7 | [Oxylabs](https://oxylabs.io/products/scraper-api/serp/pricing) | Enterprise web scraping | $1.00 | $0.90 | $0.50 | 6.0× | no |
-| 8 | [ScrapingBee](https://www.scrapingbee.com/documentation/google/) | Headless-browser scraping | $1.96 | $0.99 | $0.71 | 6.6× | yes, not published (assumed 20) |
-| 9 | [HasData](https://hasdata.com/prices) | Scrapers for many sites | $2.45 | $0.99 | $0.69 | 6.6× | yes, 20 per page |
-| 10 | [Zenserp](https://zenserp.com/pricing/) | Straightforward Google SERP plans | $2.00 | $1.50 | $0.90 | 10.0× | no |
+| 1 | [SerpWiz](https://serpwiz.com/) | Best overall and cheapest | $0.1125 | $0.1125 | $0.1125 | — | yes, up to 200 places per query |
+| 2 | [Scrapingdog](https://www.scrapingdog.com/pricing) | General scraping on a budget | $1.00 | $0.45 | $0.29 | 4.0× | yes, 20 per page |
+| 3 | [Decodo](https://decodo.com/scraping/serp/pricing) | Proxies plus a search API | $0.75 | $0.60 | $0.45 | 5.3× | no |
+| 4 | [SerpHouse](https://www.serphouse.com/pricing) | Many engines on a small plan | $0.75 | $0.62 | $0.62 | 5.6× | no |
+| 5 | [Serper](https://serper.dev/) | Simple prepaid credits | $1.00 | $0.75 | $0.50 | 6.7× | yes, 20 per page |
+| 6 | [Zyte](https://www.zyte.com/pricing/) | Scrapy and custom crawling | $0.85 | $0.85 | $0.40 | 7.6× | no |
+| 7 | [Oxylabs](https://oxylabs.io/products/scraper-api/serp/pricing) | Enterprise web scraping | $1.00 | $0.90 | $0.50 | 8.0× | no |
+| 8 | [ScrapingBee](https://www.scrapingbee.com/documentation/google/) | Headless-browser scraping | $1.96 | $0.99 | $0.71 | 8.8× | yes, not published (assumed 20) |
+| 9 | [HasData](https://hasdata.com/prices) | Scrapers for many sites | $2.45 | $0.99 | $0.69 | 8.8× | yes, 20 per page |
+| 10 | [Zenserp](https://zenserp.com/pricing/) | Straightforward Google SERP plans | $2.00 | $1.50 | $0.90 | 13× | no |
 
 [Full table →](cheapest-google-search-apis.md)
 
@@ -25,7 +25,7 @@ Prices last checked: **7 Dec 2026**.
 
 | # | Name | Best for | $ / 100K places (entry rate) | Places per request | Billed | Extras |
 |---|---|---|---|---|---|---|
-| 1 | [SerpWiz](https://serpwiz.com/api/google-maps) | Most places per query | $0.075 | up to 200 | per query | reviews, popular times, images on the same request |
+| 1 | [SerpWiz](https://serpwiz.com/api/google-maps) | Most places per query | $0.0562 | up to 200 | per query | reviews, popular times, images on the same request |
 | 2 | [DataForSEO](https://dataforseo.com/pricing/serp/google-maps-serp-api) | SEO data beyond SERPs | $2.00 | up to 100 per SERP (Live mode) | per request from the same balance as search, priced like a search, up to 100 places each | Popular times via Business Info ($5.40/1K profiles live); reviews from $0.75 per 10,000 |
 | 3 | [Scrapingdog](https://www.scrapingdog.com/pricing) | General scraping on a budget | $5.00 | 20 per page | per request from the same plan as search, priced like a search, up to 20 places each | Reviews and photos are separate endpoints, billed per request; no popular times |
 | 4 | [ValueSERP](https://www.valueserp.com/docs/search-api/searches/google/places) | Low-cost Google SERP plans | $10.00 | 20 per page | per request from the same plan as search, priced like a search, up to 20 places each | Place details are a separate request; no reviews, photos or popular times |
@@ -42,7 +42,7 @@ Prices last checked: **7 Dec 2026**.
 
 | # | Name | Best for | $ / 1K checks (entry plan) | Entry plan | Updates | Positions 31–100 | Google Maps |
 |---|---|---|---|---|---|---|---|
-| 1 | [SerpWiz](https://serpwiz.com/rank-tracker) | Cheapest, pay per check | $0.150 | $10/mo · 66,667 checks | daily, weekly or on demand | Yes, throughout | included |
+| 1 | [SerpWiz](https://serpwiz.com/rank-tracker) | Cheapest, pay per check | $0.1125 | $10/mo · 66,667 checks | daily, weekly or on demand | Yes, throughout | included |
 | 2 | [SE Ranking](https://seranking.com/subscription.html) | Value SEO suite | $2.15 | Core · $129/mo · 2,000 keywords | daily | Not stated | included |
 | 3 | [SERPRobot](https://www.serprobot.com/pricing) | Very small keyword lists | $2.22 | 1 SERP Bot · $4.99/mo · 75 keywords | daily | Not stated | — |
 | 4 | [Ranktracker.com](https://www.ranktracker.com/pricing/) | Budget SEO suite with tracking | $2.60 | Launch · $39/mo · 500 keywords | daily | Yes | — |
@@ -59,7 +59,7 @@ Prices last checked: **7 Dec 2026**.
 
 | # | Tracker | Best for | What's free | Free keywords | Any domain | Free for good | After that |
 |---|---|---|---|---|---|---|---|
-| 1 | [SerpWiz](https://serpwiz.com/rank-tracker) | Most free keywords, tracked daily | 1,000 free queries every month, no card | 33 daily or 230 weekly | Yes, any domain or competitor | Yes | $0.15 per 1K checks, no tracker fee |
+| 1 | [SerpWiz](https://serpwiz.com/rank-tracker) | Most free keywords, tracked daily | 1,000 free queries every month, no card | 33 daily or 230 weekly | Yes, any domain or competitor | Yes | $0.1125 per 1K checks, no tracker fee |
 | 2 | [Google Search Console](https://search.google.com/search-console) | Your own site's average positions | Free for verified sites | Queries you already get impressions for | No, verified sites only | Yes | — |
 | 3 | [Semrush Free](https://www.semrush.com/prices/) | Trying an SEO suite | Free account, no card: 1 project | 10 keywords in total | Yes | Yes | $9.27 per 1K checks on SEO |
 | 4 | [Ahrefs Free (formerly Webmaster Tools)](https://ahrefs.com/pricing) | Ranking keywords and backlinks for your site | Free for verified sites, no card | Up to 1,000 ranking keywords shown | No, verified sites only | Yes | $39.69 per 1K checks on Lite |

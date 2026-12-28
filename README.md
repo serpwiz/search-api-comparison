@@ -2,7 +2,7 @@
 
 Price comparisons of Google Search (SERP) APIs, Google Maps scraper APIs and rank trackers, as cost per 1,000 requests from each provider's public pricing page. Every price links to the page it came from.
 
-Prices last checked: **7 Dec 2026**.
+Prices last checked: **27 Dec 2026**.
 
 ## [Cheapest Google Search (SERP) APIs](cheapest-google-search-apis.md)
 
@@ -17,7 +17,7 @@ Prices last checked: **7 Dec 2026**.
 | 7 | [Oxylabs](https://oxylabs.io/products/scraper-api/serp/pricing) | Enterprise web scraping | $1.00 | $0.90 | $0.50 | 8.0× | no |
 | 8 | [ScrapingBee](https://www.scrapingbee.com/documentation/google/) | Headless-browser scraping | $1.96 | $0.99 | $0.71 | 8.8× | yes, not published (assumed 20) |
 | 9 | [HasData](https://hasdata.com/prices) | Scrapers for many sites | $2.45 | $0.99 | $0.69 | 8.8× | yes, 20 per page |
-| 10 | [Zenserp](https://zenserp.com/pricing/) | Straightforward Google SERP plans | $2.00 | $1.50 | $0.90 | 13× | no |
+| 10 | [cloro](https://cloro.com/pricing) |  | $2.40 | $1.15 | $1.02 | 10× | no |
 
 [Full table →](cheapest-google-search-apis.md)
 

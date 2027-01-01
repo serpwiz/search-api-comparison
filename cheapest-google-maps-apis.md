@@ -1,4 +1,4 @@
-# Best Google Maps APIs in 2026, by cost per place
+# Best Google Maps APIs in 2027, by cost per place
 
 Full write-up with per-provider notes: https://serpwiz.com/vs/best-google-maps-apis
 

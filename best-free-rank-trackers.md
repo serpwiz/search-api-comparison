@@ -1,4 +1,4 @@
-# Best free rank trackers in 2026
+# Best free rank trackers in 2027
 
 Full write-up with per-provider notes: https://serpwiz.com/vs/best-free-rank-trackers
 

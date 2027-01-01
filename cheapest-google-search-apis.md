@@ -1,4 +1,4 @@
-# Cheapest SERP APIs in 2026
+# Cheapest SERP APIs in 2027
 
 Full write-up with per-provider notes: https://serpwiz.com/vs/cheapest-serp-apis
 Prices checked 27 Dec 2026 from each provider's public pricing page. Cost per 1,000 Google searches at the rate of the plan each volume needs.

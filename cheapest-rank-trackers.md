@@ -1,4 +1,4 @@
-# Best rank trackers in 2026, by cost per check
+# Best rank trackers in 2027, by cost per check
 
 Full write-up with per-provider notes: https://serpwiz.com/vs/best-rank-trackers
 
